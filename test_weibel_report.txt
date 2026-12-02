@@ -1,0 +1,28 @@
+==============================================================================
+Weibel test report  (run: /home/xiang_jinghao/ecsimcorr/Res_Weibel_ecsim_corr_Dx_0.3_np_500_Dt_1.5, scheme: ecsim_corr)
+==============================================================================
+theory: Gamma_max = 0.0236 (k=1.16), Gamma(0.99) = 0.0232 (mode (1,1))
+  [PASS] theory Gamma_max reproduced = 0.02359
+  [PASS] Gamma(mode (1,1)) = 0.0198 +/- 0.0002 in t=72..270  (theory 0.0232) = 0.01978
+  mode analysis (Gamma vs theory):
+    k=(1,0) k=0.698: Gamma=0.0188 +/- 0.0004  theory=0.0203
+    k=(0,1) k=0.698: Gamma=0.0180 +/- 0.0008  theory=0.0203
+    k=(2,0) k=1.396: Gamma=0.0114 +/- 0.0009  theory=0.0230
+    k=(0,2) k=1.396: Gamma=0.0179 +/- 0.0004  theory=0.0230
+    k=(2,1) k=1.561: Gamma=0.0184 +/- 0.0010  theory=0.0219
+    k=(1,2) k=1.561: Gamma=0.0157 +/- 0.0008  theory=0.0219
+    k=(0,3) k=2.094: Gamma=0.0118 +/- 0.0008  theory=0.0158
+  [PASS] Gamma from ln W_B slope (t=60..260) = 0.0172  (theory max 0.0236) = 0.01716
+  [PASS] W_B saturation = 0.393 at t=358 (expected (0.15, 1.0)) = 0.3928
+  [PASS] W_B at the end = 0.240 (>= 0.05) = 0.24
+  [PASS] W_E late/early = 1.97e-03 / 1.77e-03 (factor 1.11, expected (0.0, 4.0)) = 1.112
+  [PASS] energy conservation max|dE| = 2.2e-13 (< 1e-10) = 2.201e-13
+  polarization check at W_B peak (t=360, snap 20):
+  [PASS]   polarization mode (1,1): |Fx/Fy|=1.000, arg(Fx/Fy)=3.141 rad (expect 1, pi) = 0.9999
+  [PASS]   Bz_rms / Bxy_rms = 0.125 (< 0.5) = 0.125
+  [PASS]   phase(1,1) drift over linear stage = 0.024 rad (< 0.6, aperiodic mode) = 0.02418
+  [PASS] density fluctuation rms at t=108 = 1.04% (< 3%) = 0.01044
+==============================================================================
+Summary: 11 passed, 0 failed  ->  ALL CHECKS PASSED
+Figures: /home/xiang_jinghao/ecsimcorr/Res_Weibel_ecsim_corr_Dx_0.3_np_500_Dt_1.5/Analysis
+Report:  /home/xiang_jinghao/ecsimcorr/Res_Weibel_ecsim_corr_Dx_0.3_np_500_Dt_1.5/Analysis/test_weibel_report.txt
